@@ -1,6 +1,9 @@
 <div align="center">
   <a href="https://gleev.tech">
-    <img src="./gleev.svg" alt="Gleev" width="220">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./gleev-dark.svg">
+      <img src="./gleev.svg" alt="Gleev" width="220">
+    </picture>
   </a>
   <h3>Aplicativos para organizar a rotina.</h3>
   <p><a href="https://gleev.tech">Conheça a Gleev</a> · <a href="mailto:support@gleev.tech">Fale com a gente</a></p>

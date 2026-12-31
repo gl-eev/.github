@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-24 -18 414 168" role="img" aria-label="gleev">
+  <g transform="translate(15 0) skewX(-7)" fill="none" stroke="#f4f2ff" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M67 31v55c0 29-26 41-53 25M67 58a28 28 0 1 1-56 0 28 28 0 1 1 56 0M96 12v74"/>
+    <path id="e" d="M176 78A29 29 0 1 1 184 58H129"/>
+    <use href="#e" x="80"/>
+    <path d="M286 33l20 49q3 8 6 0l29-70" stroke="#a592ff"/>
+  </g>
+</svg>

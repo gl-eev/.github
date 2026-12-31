@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-24 -18 414 168" role="img" aria-label="gleev">
-  <rect x="-24" y="-18" width="414" height="168" rx="24" fill="#ffffff"/><g transform="translate(15 0) skewX(-7)" fill="none" stroke="#19153b" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(15 0) skewX(-7)" fill="none" stroke="#19153b" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
     <path d="M67 31v55c0 29-26 41-53 25M67 58a28 28 0 1 1-56 0 28 28 0 1 1 56 0M96 12v74"/>
     <path id="e" d="M176 78A29 29 0 1 1 184 58H129"/>
     <use href="#e" x="80"/>
